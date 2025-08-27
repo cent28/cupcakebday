@@ -1,0 +1,184 @@
+body {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(images/lilychouchou.png);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+
+.plate {
+    padding: 50px;
+    border: dotted;
+    border-color: rgb(13, 134, 9);
+    border-radius: 10px;
+    text-align: center;
+    margin: 50px;
+    background-color: rgb(146, 235, 151);
+    animation: glow 2s infinite alternate;
+    position: relative;         /* keeps button layer intact */
+    z-index: 0;                 /* ensures children (like buttons) stay above */
+}
+
+
+.text {
+    font-size: 30px;
+    font-style: italic;
+    color: rgb(28, 61, 41);
+}
+
+.guide-text {
+    font-size: small;
+    color: rgb(104, 143, 15);
+}
+
+.nextbtn {
+    background-color: rgb(204, 201, 35);
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: white;
+    cursor: pointer;
+    transition: opacity 0.15s;
+}
+
+.nextbtn:hover {
+  opacity: 0.8;
+}
+
+.nextbtn:active {
+  opacity: 0.4;
+}
+
+.openbtn {
+    background-color: rgb(216, 219, 19);
+    margin-top: 10px;
+    margin-left: 5px;
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: rgb(32, 160, 199);
+    cursor: pointer;
+    transition: opacity 0.15s;
+}
+
+.nextbtn:hover { 
+  opacity: 0.8;
+}
+
+.nextbtn:active {
+  opacity: 0.4;
+}
+
+
+/* Modal styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    padding-top: 80px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+    background-color: #90e6fc;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid rgb(42, 128, 8);
+    width: 50%;
+    border-radius: 10px;
+    text-align: center;
+    color: rgb(19, 92, 43);
+    font-family: cursive;
+    animation: glow 2s infinite alternate;
+    position: relative;
+    z-index: 0;
+}
+
+.close {
+    color: #888;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: red;
+}
+
+
+.prevbtn-top {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    background-color: rgb(214, 133, 201);
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 1000;
+    transition: background-color 0.2s ease;
+}
+
+.prevbtn-top:hover {
+    background-color: rgb(247, 205, 221);
+}
+
+/* Fade-in / Fade-out */
+.fade-in {
+  animation: fadeIn 0.5s forwards;
+}
+
+.fade-out {
+  animation: fadeOut 0.5s forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(-20px); }
+}
+
+
+
+@keyframes glow {
+  0% { box-shadow: 0 0 5px #4caf50, 0 0 10px #4caf50, 0 0 20px #4caf50; }
+  50% { box-shadow: 0 0 15px #76ff7a, 0 0 30px #76ff7a, 0 0 45px #76ff7a; }
+  100% { box-shadow: 0 0 5px #4caf50, 0 0 10px #4caf50, 0 0 20px #4caf50; }
+}
+
+
+
+/* Custom glow for plate2 */
+#plate2 {
+  animation: plate2Glow 2s infinite alternate;
+}
+
+@keyframes plate2Glow {
+  0% { box-shadow: 0 0 5px #ff4da6, 0 0 10px #ff4da6, 0 0 20px #ff4da6; }
+  50% { box-shadow: 0 0 15px #ff99cc, 0 0 30px #ff99cc, 0 0 45px #ff99cc; }
+  100% { box-shadow: 0 0 5px #ff4da6, 0 0 10px #ff4da6, 0 0 20px #ff4da6; }
+}

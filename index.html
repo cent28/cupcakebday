@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="/images/1f9c1.png" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRETTY TIN!</title>
+  </head>
+  <body>
+    <div class="plate" id="plate1">
+      <div class="text">Happy Birthday my baby!</div>
+      <div class="guide-text">Click the next button!!!</div>
+      <div><button class="nextbtn" onclick="showNextPlate()">next</button></div>
+    </div>
+
+    <div class="plate" id="plate2" style="display: none">
+      <div class="text">Here's your next surprise! 🎉</div>
+      <div class="guide-text">my message for you lalove!</div>
+      <button class="nextbtn" onclick="openPlate3()">next</button>
+      <button class="openbtn" onclick="openModal()">open!</button>
+    </div>
+
+    <div class="blank-page" id="blankPage" style="display: none">
+      <button class="prevbtn-top" onclick="backToPlate2()">← previous</button>
+      <!-- You can add whatever you want here -->
+    </div>
+
+    <!-- Modal -->
+    <div id="mailModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>HAPPY BIRTHDAY MY PRETTY KRISTINE!!!! 💌</h2>
+        <p>
+          Hi my cupcakeee! sorry di ko natupad na mabigyan kita robux huhuhu,
+          but dont worry babyyy im going to surprise you with our memories here
+          mmmwaaa love you my pretty tina!
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FINISH IT CUPCAKE!!</title>
+    <link rel="stylesheet" href="gamestyle.css">
+    <link rel="icon" type="image/x-icon" href="/images/1f9c1.png">
+</head>
+<body>
+    <div id="gameContainer">
+    <canvas id="gameCanvas"></canvas>
+    <div id="countdown" class="countdown"></div>
+    <div id="failMessage" class="fail-message">You Failed!</div>
+
+
+  </div>
+
+  <!-- Start Button -->
+    <button id="startBtn" class="game-btn">Start</button>
+
+    <!-- Restart Button (hidden by default) -->
+    <button id="restartBtn" class="game-btn" style="display: none;">Restart</button>
+  </div>
+
+  <div id="winModal" class="modal">
+    <div class="modal-content">
+      <h2>🎉 Congratulations!</h2>
+      <p>You beat the game!</p>
+      <button id="nextPageBtn">Next</button>
+    </div>
+  </div>
+
+  <!-- Skip Button -->
+<button id="skipBtn" class="game-btn" style="top: 20%; bottom: auto;">Skip</button>
+
+<!-- Password Modal -->
+<div id="passwordModal" class="modal">
+  <div class="modal-content">
+    <span id="closePasswordModal" class="close-btn">&times;</span> <!-- ⬅ X inside -->
+    <div class="text glitch-text">Enter Secret Number</div>
+
+
+    
+    <div class="hint-text">hint: our birthday same ng number sa account kong cupcakehamon</div>
+    <input type="number" id="passwordInput" placeholder="Enter number..." style="padding: 10px; font-size: 1rem; border-radius: 6px; border: 1px solid #ccc;">
+    <br><br>
+    <button id="checkPasswordBtn">Submit</button>
+    <p id="passwordError" style="color: red; display: none; margin-top: 10px;">Wrong number! Try again.</p>
+  </div>
+</div>
+
+
+
+    <script src="flappy.js"></script>
+</body>
+</html>

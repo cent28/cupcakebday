@@ -1,0 +1,131 @@
+body {
+        margin: 0;
+        min-height: 100vh;
+        position: relative;
+        overflow-x: hidden;
+        }
+ /* Create a full-page background layer behind content */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    transition: opacity 0.8s ease-in-out;
+    opacity: 1;
+}
+
+/* Backgrounds via body class control the ::before pseudo-element */
+body.first-bg::before {
+    background-image: url('images/pompompurinBG.png');
+}
+
+body.second-bg::before {
+    background-image: url('images/pompom.png'); /* update with your path */
+}
+
+body.third-bg::before {
+    background-image: url('images/pprin.png'); /* update with your path */
+}
+
+        .prevbtn {
+            position: fixed;
+            top: 15px;
+            left: 15px;
+            background-color: rgb(214, 133, 201);
+            border: none;
+            border-radius: 10px;
+            padding: 10px 15px;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+            z-index: 1000;
+            transition: background-color 0.2s ease;
+        }
+
+        .prevbtn:hover {
+            background-color: rgb(247, 202, 239);
+        }
+
+    #startBtn {
+    position: fixed;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 24px;
+    font-size: 1rem;
+    background-color: rgb(220, 133, 241);
+    color: white;
+    border: solid rgb(138, 34, 69);
+    border-radius: 10px;
+    cursor: pointer;
+    z-index: 1000;
+    
+
+}
+
+#startBtn:hover {
+    background-color: rgb(247, 202, 239);
+}
+
+.dialogue {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    max-width: 600px;
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 3px double rgb(219, 116, 202);
+    border-radius: 15px;
+    border-width: 8px;
+    padding: 15px 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    font-family: Arial, Helvetica, sans-serif;
+    z-index: 999;
+}
+
+.dialogue {
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    pointer-events: none;
+}
+
+/* Active state for fading in */
+.dialogue.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.dia-text {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #333;
+    text-align: center;
+}
+
+.nextbtn {
+    margin-top: 15px;
+    background-color: rgb(214, 133, 201);
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.nextbtn:hover {
+    background-color: rgb(247, 202, 239);
+}
+
+.center-next {
+    display: block;
+}
+
